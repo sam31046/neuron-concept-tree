@@ -1,0 +1,17 @@
+{
+  "L4G1": {
+    "description": "Prominent vascular structures with branching patterns and dark central region.",
+    "feature_map_id": 826,
+    "label": 0
+  },
+  "L3G0": {
+    "description": "Dilated blood vessels with bright surrounding areas.",
+    "feature_map_id": 628,
+    "label": 1
+  },
+  "L3G1": {
+    "description": "Dark central areas with adjacent vascular networks.",
+    "feature_map_id": 873,
+    "label": 0
+  }
+}

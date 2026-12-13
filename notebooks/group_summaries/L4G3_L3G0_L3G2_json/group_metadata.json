@@ -1,0 +1,17 @@
+{
+  "L4G3": {
+    "description": "Curved lines, gradient color transition from blue to pink",
+    "feature_map_id": 221,
+    "label": 0
+  },
+  "L3G0": {
+    "description": "Curved lines, smooth gradient transition",
+    "feature_map_id": 628,
+    "label": 1
+  },
+  "L3G2": {
+    "description": "Network of thin lines, reddish hue",
+    "feature_map_id": 599,
+    "label": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "L5G1": {
+    "description": "Curved peripheral structures with a gradual gradient of blue to pink",
+    "feature_map_id": 55,
+    "label": 1
+  },
+  "L4G1": {
+    "description": "Curved edges with a blue to pink gradient",
+    "feature_map_id": 826,
+    "label": 0
+  },
+  "L4G3": {
+    "description": "Curved edges with a blue to pink gradient",
+    "feature_map_id": 221,
+    "label": 0
+  }
+}

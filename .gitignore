@@ -1,0 +1,83 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.log
+
+# Pip environment
+*.egg-info/
+*.egg
+*.whl
+dist/
+build/
+
+# Virtual environment folders
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# === VSCode & IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === Environment Variable Files ===
+.env
+**/.env
+**/**/.env
+
+# === Model Output & Large Result Folders ===
+results/
+results_resnet50_custom/
+results_resnet50_DR_5class/
+**/results/
+**/results_resnet50_custom/
+**/results_resnet50_DR_5class/
+
+# === Deep Learning Model Files ===
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.h5
+*.tflite
+*.onnx
+**/*.ckpt
+**/*.pt
+**/*.pth
+**/*.bin
+**/*.h5
+**/*.tflite
+**/*.onnx
+
+# === Graphviz Rendered Files ===
+*.gv
+*.gv.*
+
+# Local research inputs, generated subject-level images and secrets
+.env.*
+data/
+*.csv
+*.tsv
+*.parquet
+*.pkl
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+visualizations/
+notebooks/*_json/
+ukb_audit_reports/
+REPOSITORY_AUDIT_REPORT*
